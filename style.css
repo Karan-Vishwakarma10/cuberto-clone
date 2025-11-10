@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+.navbar {
+    height: 70px;
+    width: 84%;
+    margin: auto;
+    display: flex;
+    background-color: white;
+    border: 2px solid white;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.left {
+    display: flex;
+    align-items: center;
+
+}
+/* 
+.left img {
+   object-fit: cover;
+   height: 100%;
+   width: 100%;
+
+} */
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+}
+
+.right p {
+    text-transform: capitalize;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.hero {
+    height: 165px;
+    width: 80%;
+    padding: 0px 50px;
+    margin: auto;
+    margin-top: 100px;
+
+}
+
+.hero h1 {
+    font-size: 60px;
+    width: 80%;
+    text-align: center;
+    font-weight: 700;
+    font-size: 65px;
+    margin: auto;
+    margin-bottom: 18px;
+    line-height: 1.1;
+    letter-spacing: 1px;
+
+}
+
+.hero p {
+    font-size: 19px;
+    width: 70%;
+    font-weight: -100;
+    text-align: center;
+    margin: auto;
+}
+
+.herovideos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 90%;
+    margin: auto;
+    padding: 30px;
+
+    margin-top: 110px;
+
+
+}
+
+
+.fontnormal{
+    font-weight: normal;
+    
+}
+
+.herovideos video {
+    width: 99%;
+    height: 20%;
+    border-radius: 20px;
+
+
+}
+
+.hero2 {
+    height: 30%;
+    min-height: 600px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+
+
+
+}
+
+.heading{
+     margin-left: 3px;
+     padding: 20px 40px 40px 0px;
+     font-size: 18px;
+     width: 75%;
+
+}
+
+.heading h1{
+
+    text-transform: capitalize;
+}
+
+.heading span{
+    font-size: 16px;
+    text-transform: capitalize;
+}
+
+.left1 {
+    height: 450px;
+    width: 40%;
+
+}
+
+.left1 video {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+    box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
+
+
+}
+
+.right1 {
+    height: 400px;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    object-fit: cover;
+    justify-content: space-around;
+
+}
+
+.right1 p {
+    font-size: 20px;
+}
+
+.right1 button {
+    padding: 23px 40px;
+    width: 200px;
+    font-size: 22px;
+    border-radius: 100px;
+    background-color: white;
+    border: 1px solid rgb(44, 42, 42);
+}
+
+.right1 button:hover {
+    background-color: black;
+    color: white;
+    transition: all ease-in-out 0.3s;
+    cursor: pointer;
+
+}
+
+.hero3 {
+ height: auto;
+ width: 100%;
+ border-top-left-radius: 67px;
+ border-top-right-radius: 67px;
+ background-color: #121111;
+}
+
+.hero3 h1{
+    padding-left: 150px;
+    padding-top: 150px;
+    font-size: 73px;
+    color: white;
+    margin-left: 40px;
+    letter-spacing: -0.1rem;
+    
+}
+
+.vdo{
+    height: 3000px;
+    width: 80%;
+    display: flex;
+    margin: auto;
+}
+
+.vdo-left{
+    width: 40%;
+    border-radius: 2px solid white;
+    height: 100% ;
+     margin: auto;    
+     margin-right: 30px;
+    }
+    .vdo-right{
+        margin-left: 30px;
+        margin: auto;
+    width: 40%;
+    height: 100%;
+    
+}
+.vd{
+    background-color: cadetblue;
+    width: 400px;
+    margin: auto;
+    height: 540px;
+    border-radius: 20px;
+    margin-top: 120px;
+    overflow: hidden;
+    
+}
+.vd2{
+    background-color: cadetblue;
+    width: 400px;
+    margin: auto;
+    height: 540px;
+    border-radius: 20px;
+    margin-top: 350px;
+    overflow: hidden;
+}
+.vdo-left1{
+    background-color: cadetblue;
+    width: 400px;
+    margin: auto;
+    height: 450px;
+    border-radius: 20px;
+    margin-top: 20px;
+    overflow: hidden;
+    
+}
+.vdo-right2{
+    background-color: cadetblue;
+    width: 400px;
+    margin: auto;
+    height: 550px;
+    border-radius: 20px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.vd video{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+
+}
+h4{
+    color: white;
+}
+
+.vd2 video{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+
+}
